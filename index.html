@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <title>С Новым годом — зимняя открытка</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="landscape" aria-hidden="true">
+      <svg id="landscape" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice"></svg>
+    </div>
+    <div id="snow" class="snow" aria-hidden="true"></div>
+    <header class="header">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M16 2v28M4 9l24 14M4 23L28 9M12 5l4 4 4-4M12 27l4-4 4 4M5 13l5-1-1-5M23 25l-1-5 5-1M5 19l5 1-1 5M23 7l-1 5 5 1"/></g></svg>
+        <span>Зимняя открытка</span>
+      </div>
+      <span class="header-tag"><span></span> С любовью для тебя</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <div class="eyebrow"><i></i> Новогоднее чудо</div>
+      <h1 id="title">Софа, <span class="greeting">С Новым</span><br><em>годом!</em></h1>
+      <p>Пусть эта зимняя ночь подарит тебе немного волшебства, тепла и счастливых мгновений.</p>
+      <button class="primary" id="open-letter" type="button">
+        Открыть
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+      </button>
+    </section>
+    <section class="tree-area" aria-label="Интерактивная новогодняя ёлка">
+      <svg id="tree" viewBox="35 15 430 565" aria-label="Ёлка с пятью разными игрушками"></svg>
+      <div class="tree-caption">
+        <div class="caption-icon" aria-hidden="true">✧</div>
+        <div><strong>Пожелания на ёлке</strong><span id="progress-text">Нажми на игрушку, чтобы открыть пожелание</span></div>
+      </div>
+      <div class="progress" id="progress" aria-label="Открыто 0 из 5 пожеланий"></div>
+    </section>
+    <footer class="footer"><span>✦</span> Пусть чудеса продолжаются весь год</footer>
+  </main>
+  <dialog id="message" aria-labelledby="message-title">
+    <div class="dialog-content">
+      <button class="close" type="button" aria-label="Закрыть">×</button>
+      <div class="seal" aria-hidden="true">✦</div>
+      <div class="dialog-label" id="message-label">Новогоднее послание</div>
+      <h2 id="message-title"></h2>
+      <p id="message-body"></p>
+      <button class="primary dialog-done" type="button">Спасибо <span aria-hidden="true">♡</span></button>
+    </div>
+  </dialog>
+</body>
+</html>
